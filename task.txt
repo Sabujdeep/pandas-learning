@@ -1,0 +1,11 @@
+1️⃣ Read students.xlsx and print top 5 rows
+
+2️⃣ Print all column values of top 3 students
+
+3️⃣ Print students whose marks are greater than 80
+
+4️⃣ Sort the data by marks (descending) and print top 3 students
+
+5️⃣ Find the average marks of all students
+
+6️⃣ Save only the top 5 students by marks into a new Excel file
